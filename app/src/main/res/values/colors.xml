@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light scheme (simple, clean). Tu peux changer plus tard. -->
+    <color name="md_theme_primary">#2B5BFF</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#DEE3FF</color>
+    <color name="md_theme_onPrimaryContainer">#00174D</color>
+
+    <color name="md_theme_secondary">#5C5D72</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#E1E0F9</color>
+    <color name="md_theme_onSecondaryContainer">#191A2C</color>
+
+    <color name="md_theme_tertiary">#7C4DFF</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#E7DEFF</color>
+    <color name="md_theme_onTertiaryContainer">#1F0061</color>
+
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+
+    <color name="md_theme_background">#FAFAFF</color>
+    <color name="md_theme_onBackground">#1A1B1F</color>
+    <color name="splash_background">#DBEAFE</color>
+
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1A1B1F</color>
+    <color name="md_theme_surfaceVariant">#E3E1EC</color>
+    <color name="md_theme_onSurfaceVariant">#46464F</color>
+</resources>

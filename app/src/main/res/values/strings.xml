@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RsaCipherApp</string>
+    <string name="title_about">À propos</string>
+    <string name="title_generate_keys">Générer des clés</string>
+    <string name="title_encrypt">Chiffrer</string>
+    <string name="title_decrypt">Déchiffrer</string>
+
+</resources>
